@@ -16,7 +16,7 @@ For 4+ years I've run IT support at an English-speaking international school: 40
 
 | Project | What it shows |
 |---|---|
-| [it-service-desk-analytics](https://github.com/PedroPato96/it-service-desk-analytics) | A year of service desk tickets and device inventory analyzed with Python, with a Streamlit dashboard (synthetic data) |
+| [it-service-desk-analytics](https://github.com/PedroPato96/it-service-desk-analytics) | Service desk KPIs (SLA, backlog, demand, workload, CSAT) for 11k synthetic tickets, with findings and an interactive Streamlit dashboard in PT/EN/JA |
 | [QuackConverter](https://github.com/PedroPato96/QuackConverter) | Local-only image/PDF converter built to handle sensitive school files safely (LGPD/GDPR); in daily use for 12+ months |
 | [QuackInstallerMixer](https://github.com/PedroPato96/QuackInstallerMixer) | Custom multi-app Windows installers to speed up workstation setup |
 | [Q-Help](https://github.com/PedroPato96/Q-Help) | Data tool for IT asset management |
